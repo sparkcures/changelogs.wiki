@@ -1,1 +1,2 @@
-Welcome to the changelogs wiki!
+# Spark**Cures** Changelogs
+* 
